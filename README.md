@@ -4,13 +4,11 @@
 [![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/jzc7kz55rz-ui/last-words-1pct/rank.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 [![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/jzc7kz55rz-ui/last-words-1pct/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-last-words-at-1-percent-49a1b504)
 
-A tiny Python program that writes one original line to /output/entry.txt, entered in make.fun's "Last Words at 1 Percent" bounty. The line: "Tell my charger I loved it. Tell the cloud I never backed up. And if anyone asks, I died doing what I loved: at 4% brightness, watching videos about saving battery."
+A small Python script that drops a single original joke into /output/entry.txt for make.fun's "Last Words at 1 Percent" bounty — the funniest last words a phone could say as its battery hits 1%.
 
-## Run it
+The line: "Tell my charger I loved it, tell the cloud I never backed up, and if anyone asks, I died doing what I loved — at 4% brightness, watching videos about saving battery."
 
-```sh
-python3 main.py
-```
+Run it with `python3 main.py`.
 
 ---
 

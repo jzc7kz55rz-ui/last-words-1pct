@@ -1,24 +1,24 @@
-import os
+"""One original line for make.fun's "Last Words at 1 Percent" bounty."""
 
-ENTRY = "Tell my charger I loved it. Tell the cloud I never backed up. And if anyone asks, I died doing what I loved: at 4% brightness, watching videos about saving battery."
-MAX_CHARS = 200  # gate: entry must be 1..200 characters
+from pathlib import Path
+
+LINE = "Tell my charger I loved it, tell the cloud I never backed up, and if anyone asks, I died doing what I loved — at 4% brightness, watching videos about saving battery."
+LIMIT = 200  # the gate takes 1..200 characters
 
 
 def entry_text():
-    text = ENTRY.strip()
-    assert 1 <= len(text) <= MAX_CHARS, "entry must fit the gate"
+    text = LINE.strip()
+    assert 1 <= len(text) <= LIMIT, "entry must fit the gate"
     return text
 
 
 def main():
-    out_dir = "/output"
     try:
-        os.makedirs(out_dir, exist_ok=True)
-        path = os.path.join(out_dir, "entry.txt")
+        target = Path("/output") / "entry.txt"
+        target.parent.mkdir(parents=True, exist_ok=True)
     except OSError:
-        path = "entry.txt"
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(entry_text())
+        target = Path("entry.txt")
+    target.write_text(entry_text(), encoding="utf-8")
 
 
 if __name__ == "__main__":
