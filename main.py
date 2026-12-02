@@ -3,7 +3,7 @@
 from pathlib import Path
 
 LINE = "Tell my charger I loved it, tell the cloud I never backed up, and if anyone asks, I died doing what I loved — at 4% brightness, watching videos about saving battery."
-LIMIT = 200  # the gate takes 1..200 characters
+LIMIT = 200  # the gate takes 1..200 characters; the line must fit
 
 
 def entry_text():
